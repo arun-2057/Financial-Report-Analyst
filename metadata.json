@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Financial Report Analyst",
+  "description": "An AI-driven financial analyst that extracts and analyzes data from PDF financial reports. It processes information conversationally to generate structured insights on revenue trends, performance metrics, and key figures, enabling data-driven financial decisions.",
+  "requestFramePermissions": []
+}
